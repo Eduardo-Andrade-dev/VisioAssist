@@ -1,0 +1,6 @@
+
+.env
+Mobile/.env
+node_modules/
+dataset/images/
+dataset/labels/
